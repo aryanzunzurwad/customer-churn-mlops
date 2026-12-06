@@ -1,0 +1,22 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# MLflow experiment files
+mlruns/
+
+# Logs
+logs/
+
+# Testing cache
+.pytest_cache/
+
+# Environment secrets
+.env

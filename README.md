@@ -15,20 +15,38 @@ I built this project using the Telco Customer Churn dataset. Along with training
 - Used Docker to run the API in a container.
 - Built an interactive dashboard using Streamlit and Plotly.
 - Added filters and charts to explore customer churn from different angles.
+- Wrote API tests using Pytest.
 
-## Dashboard
+## Dashboard Preview
 
-The dashboard gives an overview of customer churn and includes:
+I created an interactive dashboard to explore customer churn patterns and understand which customer segments have higher churn rates.
 
-- Total customers and churn rate
+### Dashboard Overview
+
+![Dashboard Overview](churn-dashboard-screenshots/dashboard-overview.png)
+
+### Churn Analysis
+
+![Churn Analysis](churn-dashboard-screenshots/churn-analysis.png)
+
+### Churn Insights
+
+![Churn Insights](churn-dashboard-screenshots/churn-insights.png)
+
+## Dashboard Features
+
+- Total customers and churned customers
+- Overall churn rate
+- Average monthly charges
 - Churn distribution
 - Churn based on contract type
 - Churn based on payment method
-- Monthly charges and customer tenure analysis
-- Churn patterns for internet service and tech support
+- Monthly charges comparison
+- Customer tenure analysis
+- Churn patterns based on internet service and tech support
 - Business recommendations based on the analysis
 
-## Technologies used
+## Technologies Used
 
 - Python
 - Pandas and NumPy
@@ -46,36 +64,40 @@ I used the IBM Telco Customer Churn dataset, which contains information about 7,
 
 The dataset includes details such as customer tenure, contract type, payment method, monthly charges, internet service and churn status.
 
-## Run the project locally
+## Run the Project Locally
 
-First, clone the repository:
+Clone the repository:
 
 ```bash
 git clone https://github.com/aryanzunzurwad/customer-churn-mlops.git
 cd customer-churn-mlops
 ```
 
-Install the required packages:
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-To start the dashboard:
+Start the dashboard:
 
 ```bash
 streamlit run src/dashboard.py
 ```
 
-To start the FastAPI application, use:
+To start the FastAPI application:
 
 ```bash
 uvicorn src.api:app --reload
 ```
 
-Open `http://127.0.0.1:8000/docs` to explore and test the API.
+Open the API documentation:
 
-## What I learned
+```text
+http://127.0.0.1:8000/docs
+```
+
+## What I Learned
 
 While building this project, I got practical experience with data cleaning, exploratory data analysis, model training, model evaluation, API development, experiment tracking, Docker and dashboard development.
 
@@ -83,4 +105,4 @@ It also helped me understand how different parts of a machine learning project c
 
 ---
 
-**Project status:** Built as a hands-on machine learning and analytics project.
+**Project Status:** Built as a hands-on machine learning and analytics project.

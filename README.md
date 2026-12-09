@@ -1,3 +1,10 @@
+## 🚀 Live Dashboard
+
+**Explore the Customer Churn Analytics Dashboard here:**
+
+👉 [Open Live Dashboard](https://aryanzunzurwad-customer-churn-mlops-dashboard-ho7pww.streamlit.app/)
+
+The dashboard provides interactive churn analytics, customer insights, and visualizations to understand customer retention patterns.
 # Customer Churn Prediction & Analytics
 
 This project is about understanding why telecom customers leave a service and using machine learning to predict which customers may be likely to leave.

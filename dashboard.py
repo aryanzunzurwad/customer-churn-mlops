@@ -13,8 +13,7 @@ st.set_page_config(
 # Load dataset
 @st.cache_data
 def load_data():
-    return pd.read_csv("data/processed/cleaned_telco.csv")
-
+    return pd.read_csv("cleaned_telco.csv")
 df = load_data()
 
 # Dashboard title
